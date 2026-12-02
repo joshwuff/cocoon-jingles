@@ -1,1 +1,39 @@
-
+{
+  "name": "Custom Halo & Spider-Man Jingles",
+  "xbox": [
+    {
+      "name": "Halo: Combat Evolved",
+      "file": "jingles/xbox/halo-ce.ogg",
+      "regex": "halo.*(combat evolved|ce|\\b1\\b)"
+    },
+    {
+      "name": "Halo 2",
+      "file": "jingles/xbox/halo-2.ogg",
+      "regex": "halo.*2"
+    }
+  ],
+  "xbox360": [
+    {
+      "name": "Halo 3",
+      "file": "jingles/xbox360/halo-3.ogg",
+      "regex": "halo.*3"
+    }
+  ],
+  "psp": [
+    {
+      "name": "Spider-Man 3",
+      "file": "jingles/psp/spider-man-3.ogg",
+      "regex": "spider[- ]?man.*3"
+    },
+    {
+      "name": "Spider-Man: Friend or Foe",
+      "file": "jingles/psp/spider-man-friend-or-foe.ogg",
+      "regex": "spider[- ]?man.*friend or foe"
+    },
+    {
+      "name": "Spider-Man: Web of Shadows",
+      "file": "jingles/psp/spider-man-web-of-shadows.ogg",
+      "regex": "spider[- ]?man.*web of shadows"
+    }
+  ]
+}
