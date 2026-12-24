@@ -35,5 +35,19 @@
       "file": "jingles/psp/spider-man-web-of-shadows.ogg",
       "regex": "spider[- ]?man.*web of shadows"
     }
+  ],
+  "snes": [
+    {
+      "name": "Super Punch-Out!!",
+      "file": "jingles/snes/super-punch-out.ogg",
+      "regex": "super punch[- ]?out"
+    }
+  ],
+  "nds": [
+    {
+      "name": "My Little Pony: Pinkie Pie's Party",
+      "file": "jingles/nds/mlp-pinkie-pies-party.ogg",
+      "regex": "(my little pony|mlp).*pinkie pie"
+    }
   ]
 }
